@@ -8,7 +8,7 @@ export function BookingSection() {
     process.env.NEXT_PUBLIC_GOOGLE_CALENDAR_URL ||
     "https://calendar.app.google/cnKYgt9LN9YFocCQ9";
 
-  return (
+ return (
     <section id="citas" className="py-20">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="glass-panel rounded-3xl p-8 sm:p-12 border border-sky-500/30 tech-glow">
